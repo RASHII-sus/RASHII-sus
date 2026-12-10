@@ -1,6 +1,6 @@
 <div align="center">
 
-# RASHID ISLAM <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32">
+# Hi, I'm RASHID ISLAM <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32">
 
 ### Software Engineering Student · Full-Stack Developer · Automation, DevOps & DevSecOps
 
@@ -19,6 +19,7 @@
 
 I’m a BSSE student at **Riphah International University (RIU)** focused on building practical software and developing my skills across full-stack engineering, automation, DevOps, and DevSecOps.
 
+I build practical, scalable, and user-focused digital experiences and I'm constantly learning new technologies along the way.
 I enjoy taking a project from an idea through implementation, learning how its parts fit together, and improving the result through iteration. My repositories include web and software design projects, a secure e-ticketing project, DevOps activities, and work in parallel and distributed computing. I’m continuing to build experience with reliable software design, automated workflows, and deployment practices.
 
 ---
