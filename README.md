@@ -2,7 +2,7 @@
 
 # RASHID ISLAM <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32">
 
-### Software Engineering Student · Full-Stack Developer · Automation & DevOps Learner
+### Software Engineering Student · Full-Stack Developer · Automation, DevOps & DevSecOps
 
 [![GitHub](https://img.shields.io/badge/GitHub-View_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RASHII-sus?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rashid-ulislam-3697b4173/)
@@ -17,7 +17,7 @@
 
 ## About Me
 
-I’m a BSSE student at RIU focused on building practical software and developing my skills across full-stack engineering, automation, and DevOps.
+I’m a BSSE student at **Riphah International University (RIU)** focused on building practical software and developing my skills across full-stack engineering, automation, DevOps, and DevSecOps.
 
 I enjoy taking a project from an idea through implementation, learning how its parts fit together, and improving the result through iteration. My repositories include web and software design projects, a secure e-ticketing project, DevOps activities, and work in parallel and distributed computing. I’m continuing to build experience with reliable software design, automated workflows, and deployment practices.
 
@@ -31,6 +31,7 @@ I enjoy taking a project from an idea through implementation, learning how its p
 - Backend development and application integration
 - Automation and workflow improvement
 - DevOps practices and deployment workflows
+- DevSecOps and security automation
 - Git, GitHub, Docker, and developer tooling
 - Distributed and parallel computing
 - Security-focused software projects
@@ -64,19 +65,27 @@ I enjoy taking a project from an idea through implementation, learning how its p
 
 ## Featured Projects
 
-| Project | Focus | Technology |
+| Project | What it demonstrates | Technologies |
 |---|---|---|
-| [**Secure E-Ticket**](https://github.com/RASHII-sus/Secure_ETicket) | E-ticketing project with a security focus | Python · CSS |
-| [**DevOps Project**](https://github.com/RASHII-sus/DevOps-project) | DevOps-focused project | Shell · JavaScript · Docker |
-| [**Software Design & Architecture**](https://github.com/RASHII-sus/Software-Design-Architecture-) | Software design and architecture project | Java · TypeScript · JavaScript |
-| [**Hotel Booking System**](https://github.com/RASHII-sus/Hotel-Booking-System-) | Hotel booking application | JavaScript · Java · C# · Python |
-| [**Distributed Data Processing**](https://github.com/RASHII-sus/Distributed-Big-Data-Processing-and-Performance-Optimization-Using-MPI-and-C-) | Parallel and distributed computing project | C++ · Python · Jupyter Notebook |
+| [**Secure E-Ticket**](https://github.com/RASHII-sus/Secure_ETicket) | Secure event booking, role-based access, QR tickets, and integrity checks | Python · Streamlit · SQLite · PBKDF2-HMAC-SHA256 · HMAC-SHA256 |
+| [**Node.js on Kubernetes**](https://github.com/RASHII-sus/DevOps-project) | Containerized deployment with CI/CD and AWS infrastructure | Node.js · Express · Docker · Kubernetes · AWS EC2/ECR · GitHub Actions |
+| [**SDA-Pro Security Platform**](https://github.com/RASHII-sus/Software-Design-Architecture-) | Security detection and automated response using integrated services | Spring Boot · NestJS · React · PostgreSQL · Redis · RabbitMQ · Docker Compose |
+| [**Hotel Booking System**](https://github.com/RASHII-sus/Hotel-Booking-System-) | Full-stack booking app with a separate web frontend and backend | React · Vite · Python · Flask · SQLite |
+| [**Distributed Data Processing**](https://github.com/RASHII-sus/Distributed-Big-Data-Processing-and-Performance-Optimization-Using-MPI-and-C-) | Parallel processing with static and dynamic work scheduling | C++17 · Open MPI · Streamlit · Jupyter |
 
 ---
 
-## GitHub
+## GitHub Activity
 
-Explore my [repositories](https://github.com/RASHII-sus?tab=repositories) and [profile](https://github.com/RASHII-sus).
+<div align="center">
+
+<img src="https://ghchart.rshah.org/RASHII-sus" alt="GitHub contribution activity" width="95%" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=RASHII-sus&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+Browse all [repositories](https://github.com/RASHII-sus?tab=repositories).
 
 ---
 
@@ -84,7 +93,7 @@ Explore my [repositories](https://github.com/RASHII-sus?tab=repositories) and [p
 
 - Scalable full-stack applications
 - Automation, CI/CD, and deployment pipelines
-- Cloud-native application fundamentals
+- DevOps, DevSecOps, and secure delivery practices
 - Clean architecture and maintainable system design
 - Security-minded development
 
@@ -96,8 +105,8 @@ Explore my [repositories](https://github.com/RASHII-sus?tab=repositories) and [p
 - Full-Stack Development
 - Automation Engineering
 - DevOps and Platform Engineering
+- DevSecOps and security automation
 - Backend or API Development
-- Cloud Engineering
 - Open-source collaboration
 
 ---
