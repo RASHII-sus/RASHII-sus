@@ -1,6 +1,6 @@
 <div align="center">
 
-# RASHID ISLAM
+# RASHID ISLAM <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32">
 
 ### Software Engineer · Full-Stack Developer · Automation Engineer · DevOps Enthusiast
 
@@ -15,7 +15,7 @@
 
 ---
 
-## Professional Profile
+## About Me
 
 Bachelor of Science in Software Engineering student at RIU with hands-on experience in software development, system design, frontend and backend engineering, DevOps workflows, and automation.
 
